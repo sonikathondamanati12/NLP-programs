@@ -1,0 +1,1 @@
+<FreqDist with 3 samples and 17 outcomes>
